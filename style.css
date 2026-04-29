@@ -1,0 +1,736 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Space+Grotesk:wght@300..700&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+.logo{
+    font-weight: normal;
+}
+.logo span{
+    color: gray;
+}
+.burger{
+    display: none;
+}
+#menu-toggle{
+    display: none;
+}
+nav{
+    display: flex;
+    padding: 30px 40px;
+    justify-content: space-between;
+}
+ul{
+    display: flex;
+    gap: 30px;
+    margin-top: 15px;
+}
+ul li {
+    list-style: none;
+    display: inline-block;
+    padding: 10px 15px;
+    background-image: linear-gradient(black, black);
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: 0% 2px;
+    transition: background-size 0.3s ease;
+}
+ul li:hover {
+    background-size: 100% 2px;
+}
+nav button{
+    width: 150px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+nav button:hover{
+    transition: all 0.3s ease-out;
+    background-color: black;
+    color: white;
+}
+.sect1 h1{
+    font-size: 50px;
+    margin-left: 100px;
+    margin-top: 100px;
+}
+.sect1 h2{
+    display: none;
+}
+.sect1 p{
+    color: #8F95A5;
+    margin-left: 100px;
+    margin-top: -70px;
+}
+.sect1 button{
+    width: 220px;
+    height: 70px;
+    background-color: #263238;
+    color: white;
+    border: 1px solid #263238;
+    border-radius: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 100px;
+    margin-top: 40px;
+}
+.sect1 button:hover{
+    background-color: white;
+    color: black;
+    transition: all 0.3s ease-out;
+}
+.sect1img{
+    margin-left: 790px;
+    margin-top: -650px;
+    height: 600px;
+}
+.lampImg{
+    position: relative;
+    left: 450px;
+    bottom: 140px;
+}
+.sect2{
+    height: 1000px;
+}
+.sect2 h1{
+    text-align: center;
+    margin-top: 90px;
+}
+.speakingCard{
+    background-color: #F5F5F5;
+    width: 400px;
+    margin-left: 100px;
+    margin-top: 50px;
+    border-radius: 10px;
+    height: 780px;
+    position: relative;
+    top: 30px;
+}
+.speakingCard h2{
+    color: #263238;
+    margin-top: 10px;
+    margin-left: 25px;
+}
+.speakingCard p{
+    margin-left: 25px;
+    margin-top: 20px;
+}
+.speakingCard button{
+    background-color: #263238;
+    color: white;
+    padding: 10px;
+    border: none;
+    width: 150px;
+    border-radius: 5px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.writingCard{
+    background-color: #F5F5F5;
+    width: 400px;
+    margin-left: 20px;
+    margin-top: 80px;
+    border-radius: 10px;
+    height: 480px;
+}
+.writingCard h2{
+    color: #263238;
+    margin-top: -30px;
+    margin-left: 25px;
+}
+.writingCard p{
+    margin-left: 25px;
+    margin-top: 20px;
+}
+.writingCard button{
+    background-color: #263238;
+    color: white;
+    padding: 10px;
+    border: none;
+    width: 150px;
+    border-radius: 5px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.writingCard img{
+    margin-left: 100px;
+
+}
+.readingCard{
+    background-color: #F5F5F5;
+    width: 400px;
+    margin-left: 940px;
+    margin-top: -750px;
+    border-radius: 10px;
+    height: 480px;
+}
+.readingCard h2{
+    color: #263238;
+    margin-top: 15px;
+    margin-left: 25px;
+}
+.readingCard p{
+    margin-left: 25px;
+    margin-top: 20px;
+}
+.readingCard button{
+    background-color: #263238;
+    color: white;
+    padding: 10px;
+    border: none;
+    width: 150px;
+    border-radius: 5px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.readingCard img{
+    margin-left: 20px;
+}
+.listeningCard{
+    background-color: #F5F5F5;
+    width: 400px;
+    margin-left: 520px;
+    border-radius: 10px;
+    height: 280px;
+    width: 820px;
+    margin-top: 20px;
+}
+.listeningCard h2{
+    color: #263238;
+    margin-top: -220px;
+    margin-left: 25px;
+}
+.listeningCard p{
+    margin-left: 25px;
+    margin-top: 20px;
+}
+.listeningCard button{
+    background-color: #263238;
+    color: white;
+    padding: 10px;
+    border: none;
+    width: 150px;
+    border-radius: 5px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.listeningCard img{
+    margin-left: 420px;
+}
+.offerh1{
+    margin-top: 150px;
+    margin-left: 100px;
+}
+.offerP{
+    color: #8F95A5;
+    margin-left: 100px;
+    margin-top: 20px;
+}
+.offers{
+    display: flex;
+    gap: 100px;
+    margin-left: 100px;
+    margin-top: 100px;
+}
+.offers h1{
+    text-align: center;
+}
+.offers p{
+    color: #8F95A5;
+    text-align: center;
+}
+.sect3 img{
+    margin-left: 850px;
+    margin-top: -400px;
+}
+.sect4{
+    padding: 120px 0px;
+}
+.sect4h1{
+    text-align: center;
+}
+.cards{
+    display: flex;
+}
+.self{
+    padding: 20px;
+    margin-left: 80px;
+}
+.self h2{
+    margin-top: 20px;
+    color: #263238;
+}
+.self p{
+    color: #8F95A5;
+    margin-top: 20px;
+}
+.price p{
+    color: black;
+    background-color: gainsboro;
+    width: 200px;
+    text-align: center;
+    padding: 10px;
+    font-size: 18px;
+    span{
+        color: #8F95A5;
+        font-size: 15px;
+    }
+}
+.self2 .price2 p{
+    color: black;
+    background-color: gainsboro;
+    width: 200px;
+    text-align: center;
+    padding: 10px;
+    font-size: 18px;
+    margin-top: 40px;
+    span{
+        color: #8F95A5;
+        font-size: 15px;
+    }
+}
+.self2{
+    padding: 20px;
+    margin-left: 100px;
+}
+.self2 img{
+    margin-left: -50px;
+}
+.self2 h2{
+    margin-top: 40px;
+    color: #263238;
+}
+.self2 p{
+    color: #8F95A5;
+    margin-top: 30px;
+}
+.self3{
+    padding: 20px;
+    margin-left: 100px;
+}
+.self3 img{
+    margin-left: -40px;
+    margin-top: -20px;
+}
+.self3 h2{
+    margin-top: -20px;
+    color: #263238;
+}
+.self3 p{
+    color: #8F95A5;
+    margin-top:30px;
+}
+.self3 .price p{
+    color: black;
+    background-color: gainsboro;
+    width: 200px;
+    text-align: center;
+    padding: 10px;
+    font-size: 18px;
+    margin-top: 40px;
+    span{
+        color: #8F95A5;
+        font-size: 15px;
+    }
+}
+.sect5 img{
+    margin-left: 100px;
+    margin-top: 100px;
+}
+.sect5 h1{
+    margin-left: 800px;
+    margin-top: -400px;
+}
+.sect5 p{
+    margin-left: 800px;
+    margin-top: 30px;
+    color: #8F95A5;
+}
+.sect5 input{
+    margin-left: 800px; 
+    margin-top: 60px;
+    border-radius: 10px;
+    width: 300px;
+    padding: 20px;
+    border: 1px solid #8F95A5;
+}
+
+.sect5 button{
+    background-color: #263238;
+    color: white;
+    padding: 20px;
+    width: 180px;
+    border-radius: 10px;
+}
+.sect5 button:hover{
+    background-color: white;
+    color: black;
+    border: 1px solid #263238;
+    transition: all 0.3s ease-out;
+}
+hr{
+    margin-top: 200px;
+    width: 1300px;
+    margin-left: 90px;
+}
+footer h1{
+    margin-left: 100px;
+    margin-top: 30px;
+    font-weight: normal;
+    span{
+        color: #8F95A5;
+    }
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+}
+footer p{
+    margin-top: 40px;
+    position: relative;
+    right: 120px;
+}
+@media (max-width: 992px){
+    .logo{
+        margin-left: 120px;
+    }
+    ul{
+        margin-left: 150px;
+        gap: 50px;
+        flex-shrink: 0;
+        margin-top: 0;
+    }
+    nav button{
+        width: 200px;
+        height: 70px;
+        margin-left: 100px;
+        flex-shrink: 0;
+    }
+    .sect1img{
+       margin-left: 780px;
+    }
+    .sect2 h1{
+        text-align: center;
+        margin-left: 500px;
+    }
+    .readingCard{
+        position: relative;
+        left: 80px;
+    }
+    .listeningCard{
+        position: relative;
+        left: 80px;
+    }
+    .offerh1{
+        margin-left: 180px;
+    }
+    .offerP{
+        margin-left: 180px;
+    }
+    .offers{
+        margin-left: 180px;
+    }
+    .sect4h1{
+        text-align: center;
+        margin-left: 550px;
+    }
+    .self {
+        margin-left: 80px;
+    }
+    .self2{
+        margin-left: -80px;
+        margin-top: 5px;
+    }
+    .self p{
+        width: 500px;
+    }
+     .price p{
+        width: 200px;
+     
+    }
+    .self3 p{
+        width: 500px;
+    }
+    .sect5 p{
+        width: 380px;
+    }
+    .sect5 button{
+        margin-left: 1105px;
+        position: relative;
+        bottom: 64px;
+    }
+    footer p{
+        margin-left: 900px;
+        flex-shrink: 0;
+    }
+}
+
+@media (max-width: 767px){
+    .logo{
+        margin-left: 50px;
+    }
+    .burger{
+        display: block;
+        position: absolute;
+        top: 25px;
+        left: 1500px;
+        cursor: pointer;
+    }
+
+    .burger div{
+        width: 25px;
+        height: 3px;
+        background: black;
+        margin: 5px 0;
+        transition: 0.3s;
+        
+    }
+
+    ul{
+        position: absolute;
+        top: 70px;
+        left: 880px;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        transform: translateY(-200%);
+        transition: 0.3s;
+    }
+
+    #menu-toggle:checked ~ ul{
+        transform: translateY(0);
+    }
+
+    nav button{
+        display: none;
+    }
+
+    nav button{
+        display: none;
+    }
+    .sect1img{
+       margin-left: 780px;
+    }
+    .sect2 h1{
+        text-align: center;
+        margin-left: 800px;
+    }
+    .cards{
+        margin-left: 90px;
+    }
+    .readingCard{
+        margin-left: 950px;
+    }
+    .listeningCard{
+        position: relative;
+        left: 80px;
+    }
+    .offerh1{
+        margin-left: 180px;
+    }
+    .offerP{
+        margin-left: 180px;
+    }
+    .offers{
+        margin-left: 180px;
+    }
+    .sect4h1{
+        text-align: center;
+        margin-left: 550px;
+    }
+    .self {
+        margin-left: 80px;
+    }
+    .self2{
+        margin-left: -80px;
+        margin-top: 5px;
+    }
+    .self p{
+        width: 500px;
+    }
+     .price p{
+        width: 200px;
+     
+    }
+    .self3 p{
+        width: 500px;
+    }
+    .sect5 p{
+        width: 380px;
+    }
+    .sect5 h1{
+        flex-shrink: 0;
+        width: 300px;
+    }
+    .sect5 button{
+        margin-left: 1105px;
+        position: relative;
+        bottom: 64px;
+    }
+}
+
+@media (max-width: 575px){
+    .logo{
+        margin-left: 500px;
+    }
+    .burger{
+        left: 1200px;
+    }
+    ul{
+        left: 700px;
+    }
+    .sect1img{
+       margin-left: 600px;
+       position: relative;
+       bottom: 150px;
+    }
+    .lampImg{
+        display: none;
+    }
+    .sect1 h1{
+        display: none;
+    }
+    .sect1 h2{
+        display: block;
+        margin-left: 680px;
+        margin-top: 500px;
+        font-size: 30px;
+        flex-shrink: 0;
+        width: 100%;
+    }
+    .sect1 p{
+        position: relative;
+        left: 610px;
+        top: 80px;
+    }
+    .sect1 button{
+        position: relative;
+        left: 650px;
+        top: 80px;
+    }
+    .sect2 h1{
+        text-align: center;
+        margin-left: 820px;
+        margin-top: 200px;
+    }
+    .sect2{
+        height: 1500px;
+    }
+    .cards{
+        margin-left: 90px;
+    }
+    .readingCard{
+        width: 400px;
+        height: 777px;
+        flex-shrink: 0;
+        margin-left: 370px;
+        margin-top: 50px;
+    }
+    .readingCard img{
+        width: 300px;
+        margin-left: 60px;
+        margin-top: 50px;
+    }
+    .readingCard h2{
+        margin-top: 60px;
+    }
+    .readingCard p{
+        width: 230px;
+    }
+    .readingCard button{
+        margin-top: 150px;
+    }
+    .listeningCard{
+        width: 400px;
+        height: 777px;
+        flex-shrink: 0;
+        margin-left: 820px;
+        margin-top: -777px;
+    }
+    .listeningCard img{
+        width: 300px;
+        margin-left: 60px;
+        margin-top: 50px;
+    }
+    .listeningCard h2{
+        margin-top: 60px;
+    }  
+    .listeningCard p{
+        width: 230px;
+    }
+    .listeningCard button{
+        margin-top: 150px;
+    }
+    .speakingCard{
+        margin-left: 360px;
+    }
+    .writingCard{
+        width: 400px;
+        height: 777px;
+        flex-shrink: 0;
+        margin-left: 60px;
+    }
+    .writingCard img{
+        width: 300px;
+        margin-left: 60px;
+        margin-top: 50px;
+    }
+    .writingCard h2{
+        margin-top: 60px;
+    }
+    .writingCard button{
+        margin-top: 140px;
+    }
+    .offerh1{
+        margin-left: 700px;
+        margin-top: 400px;
+        flex-shrink: 0;
+        width: 100%;
+    }
+    .sect3 img{
+        margin-left: 530px;
+        position: relative;
+        bottom: 430px;
+    }
+    .offerP{
+        margin-left: 700px;
+        text-align: center;
+        margin-top: 500px;
+        flex-shrink: 0;
+        width: 100%;
+        margin-left: 480px;
+    }
+    .offers{
+        margin-left: 560px;
+    }
+    .sect4h1{
+        text-align: center;
+        margin-left: 550px;
+    }
+    .self {
+        margin-left: 80px;
+    }
+    .self2{
+        margin-left: -80px;
+        margin-top: 5px;
+    }
+    .self p{
+        width: 500px;
+    }
+     .price p{
+        width: 200px;
+     
+    }
+    .self3 p{
+        width: 500px;
+    }
+    .sect5 p{
+        width: 380px;
+    }
+}
